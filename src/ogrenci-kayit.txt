@@ -1,0 +1,7 @@
+﻿OGRENCI KAYIT OZELLIGI
+
+Ogrenci numarasi: 1001
+Ad Soyad: Ahmet Yilmaz
+Bolum: Bilgisayar Programciligi
+
+Sonuc: Ogrenci kaydedildi.
